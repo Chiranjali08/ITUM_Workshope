@@ -6,5 +6,5 @@ This will help us simulate a merge conflict when multiple members make different
 
 ---
 
-Please edit this line 👇  
-**Hello from <chiranjali>!**
+Please edit this line 👇  cd
+**Hello from <chiranjali Kodithuwakku>!**
