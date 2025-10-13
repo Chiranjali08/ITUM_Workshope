@@ -7,4 +7,4 @@ This will help us simulate a merge conflict when multiple members make different
 ---
 
 Please edit this line 👇  
-**Hello from <your_name>!**
+**Hello from <chiranjali>!**
